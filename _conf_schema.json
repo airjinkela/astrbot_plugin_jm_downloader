@@ -1,0 +1,8 @@
+{
+  "file_encrypt": {
+    "description": "启用文件密码加密",
+    "hint": "启用后 将使用标题生成一个6位字符串作为文件密码",
+    "type": "bool",
+    "default": true
+  }
+}

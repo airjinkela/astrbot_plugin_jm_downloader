@@ -1,0 +1,8 @@
+name: astrbot_plugin_jm_downloader
+display_name: JM 下载
+desc: AstrBot 禁漫天堂下载器。
+version: v0.0.1
+author: StarField Xu
+repo: https://github.com/airjinkela/astrbot_plugin_jm_downloader
+entry: main.py
+
